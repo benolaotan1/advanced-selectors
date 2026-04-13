@@ -1,0 +1,56 @@
+body{
+     font-family: Arial, sans-serif;
+     background-color: rgb(17, 23, 35);
+    color: rgb(206, 125, 125);
+}
+h1{
+    color: rgb(248, 248, 248);
+}
+
+/* Attribute Selector */
+a{
+  color: rgb(53, 109, 187);
+  text-decoration: none;
+}
+
+a:hover {
+    color: blue;
+}
+  
+/* Child Selector */
+ul>li {
+    font-weight: bold;
+}
+
+/* Sibling Selector */
+h1+p {
+    background-color: rgb(142, 142, 101);
+    padding: 10px;
+    border-radius: 5px;
+}
+  
+/* :hover Pseudo-class */
+ul li:nth-child(3) {
+    background-color: rgb(59, 164, 209);
+}
+
+/* :not(selector) Pseudo-class */
+p:not(:first-of-type) {
+    text-decoration: underline;
+}
+
+/* ::before Pseudo-element */
+ul li ::before{
+    content: "";
+}
+
+/* ::after Pseudo-element */
+a::after{
+    content: "";
+}
+
+/* ::first-letter Pseudo-element */
+p::first-letter{
+   font-size: 200%;
+   color: rgb(251, 9, 9);
+}
